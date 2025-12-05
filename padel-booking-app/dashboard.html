@@ -1,0 +1,60 @@
+<!<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PadelBook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#10b981',
+                        accent: '#f59e0b',
+                        dark: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <div id="dashboard-container">
+        <!-- Dashboard akan diisi secara dinamis berdasarkan role -->
+        <div class="flex justify-center items-center h-screen">
+            <div class="text-center">
+                <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-primary mx-auto mb-4"></div>
+                <p class="text-gray-600">Memuat dashboard...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load semua script dashboard -->
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/user-dashboard.js"></script>
+    <script src="js/partner-dashboard.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+    
+    <script>
+        // Load dashboard berdasarkan role user yang login
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentUser = getCurrentUser();
+            
+            if (!currentUser) {
+                // Jika tidak ada user yang login, redirect ke login page
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Load dashboard sesuai role
+            loadDashboard(currentUser.role);
+        });
+    </script>
+</body>
+</html>

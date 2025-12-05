@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - PadelONE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#10b981',
+                        accent: '#f59e0b',
+                        dark: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-table-tennis-paddle-ball text-2xl text-primary"></i>
+                    <a href="index.html" class="text-2xl font-bold text-dark">Padel<span class="text-primary">ONE</span></a>
+                </div>
+                <a href="index.html" class="text-gray-600 hover:text-primary">
+                    <i class="fas fa-arrow-left mr-2"></i>Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="py-12 md:py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-md mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="p-8">
+                    <div class="text-center mb-8">
+                        <h1 class="text-3xl font-bold text-dark mb-2">Masuk ke Akun Anda</h1>
+                        <p class="text-gray-600">Pilih jenis akun untuk melanjutkan</p>
+                    </div>
+
+                    <!-- Role Selection -->
+                    <div class="grid grid-cols-3 gap-4 mb-8">
+                        <button id="role-user" class="role-btn border border-gray-300 rounded-lg p-4 text-center hover:border-primary hover:bg-blue-50 transition active-role">
+                            <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-user text-primary text-xl"></i>
+                            </div>
+                            <span class="font-medium">User</span>
+                        </button>
+                        <button id="role-partner" class="role-btn border border-gray-300 rounded-lg p-4 text-center hover:border-secondary hover:bg-green-50 transition">
+                            <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-handshake text-secondary text-xl"></i>
+                            </div>
+                            <span class="font-medium">Mitra</span>
+                        </button>
+                        <button id="role-admin" class="role-btn border border-gray-300 rounded-lg p-4 text-center hover:border-accent hover:bg-amber-50 transition">
+                            <div class="bg-amber-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-cog text-accent text-xl"></i>
+                            </div>
+                            <span class="font-medium">Admin</span>
+                        </button>
+                    </div>
+
+                    <!-- Login Form -->
+                    <form id="loginForm">
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="password" class="block text-gray-700 mb-2">Password</label>
+                            <input type="password" id="password" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Masukkan password" required>
+                        </div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center">
+                                <input type="checkbox" id="remember" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                <label for="remember" class="ml-2 text-gray-700">Ingat saya</label>
+                            </div>
+                            <a href="#" class="text-primary hover:underline">Lupa password?</a>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg hover:bg-blue-700 transition font-medium mb-4">Masuk</button>
+                        
+                        <div class="text-center">
+                            <p class="text-gray-600">Belum punya akun? 
+                                <a href="#" id="registerLink" class="text-primary font-medium hover:underline">Daftar sebagai User</a>
+                            </p>
+                        </div>
+                    </form>
+
+                    <!-- Demo Login Info -->
+                    <div class="mt-8 p-4 bg-gray-50 rounded-lg">
+                        <p class="text-sm text-gray-600 mb-2"><strong>Login Demo:</strong> Gunakan kredensial berikut untuk mencoba:</p>
+                        <div id="demoCredentials" class="text-sm">
+                            <p><span class="font-medium">User:</span> user@demo.com / password</p>
+                            <p><span class="font-medium">Mitra:</span> mitra@demo.com / password</p>
+                            <p><span class="font-medium">Admin:</span> admin@demo.com / password</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="footer-inner text-center md:text-left">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <i class="fas fa-table-tennis-paddle-ball"></i>
+                    </div>
+                    <div>
+                        <a href="index.html" class="logo-text">Padel<span class="one-accent">ONE</span></a>
+                        <p class="muted">Booking lapangan padel terbaik dengan pengalaman tanpa ribet.</p>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <p class="text-gray-400">@2025 PadelONE. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script>
+        // Menangani pemilihan role
+        document.addEventListener('DOMContentLoaded', function() {
+            const roleButtons = document.querySelectorAll('.role-btn');
+            const registerLink = document.getElementById('registerLink');
+            const demoCredentials = document.getElementById('demoCredentials');
+            
+            // Cek apakah ada parameter role di URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const roleFromUrl = urlParams.get('role');
+            
+            // Fungsi untuk mengaktifkan role
+            function activateRole(role) {
+                // Hapus kelas active dari semua tombol
+                roleButtons.forEach(btn => {
+                    btn.classList.remove('active-role');
+                    btn.classList.remove('border-primary', 'border-secondary', 'border-accent');
+                    btn.classList.remove('bg-blue-50', 'bg-green-50', 'bg-amber-50');
+                });
+                
+                // Tambahkan kelas active ke tombol yang sesuai
+                const activeBtn = document.getElementById(`role-${role}`);
+                if (activeBtn) {
+                    activeBtn.classList.add('active-role');
+                    
+                    // Tambahkan border dan background sesuai role
+                    if (role === 'user') {
+                        activeBtn.classList.add('border-primary', 'bg-blue-50');
+                    } else if (role === 'partner') {
+                        activeBtn.classList.add('border-secondary', 'bg-green-50');
+                    } else if (role === 'admin') {
+                        activeBtn.classList.add('border-accent', 'bg-amber-50');
+                    }
+                }
+                
+                // Update teks tautan registrasi
+                if (role === 'user') {
+                    registerLink.textContent = 'Daftar sebagai User';
+                    registerLink.href = '#';
+                } else if (role === 'partner') {
+                    registerLink.textContent = 'Daftar sebagai Mitra';
+                    registerLink.href = '#';
+                } else {
+                    registerLink.textContent = 'Hubungi Admin';
+                    registerLink.href = '#';
+                }
+                
+                // Update placeholder email berdasarkan role
+                const emailInput = document.getElementById('email');
+                if (role === 'user') {
+                    emailInput.placeholder = 'user@email.com';
+                    demoCredentials.innerHTML = '<p><span class="font-medium">User:</span> user@demo.com / password</p>';
+                } else if (role === 'partner') {
+                    emailInput.placeholder = 'mitra@email.com';
+                    demoCredentials.innerHTML = '<p><span class="font-medium">Mitra:</span> mitra@demo.com / password</p>';
+                } else if (role === 'admin') {
+                    emailInput.placeholder = 'admin@email.com';
+                    demoCredentials.innerHTML = '<p><span class="font-medium">Admin:</span> admin@demo.com / password</p>';
+                }
+            }
+            
+            // Aktifkan role dari URL atau default ke user
+            if (roleFromUrl && ['user', 'partner', 'admin'].includes(roleFromUrl)) {
+                activateRole(roleFromUrl);
+            } else {
+                activateRole('user');
+            }
+            
+            // Tambahkan event listener untuk tombol role
+            roleButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const role = this.id.replace('role-', '');
+                    activateRole(role);
+                });
+            });
+            
+            // Handle form submission
+            document.getElementById('loginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Dapatkan role yang aktif
+                let activeRole = 'user';
+                roleButtons.forEach(btn => {
+                    if (btn.classList.contains('active-role')) {
+                        activeRole = btn.id.replace('role-', '');
+                    }
+                });
+                
+                // Dapatkan nilai form
+                const email = document.getElementById('email').value;
+                const password = document.getElementById('password').value;
+                
+                // Login dengan auth.js
+                if (loginUser(email, password, activeRole)) {
+                    // Redirect ke dashboard
+                    window.location.href = 'dashboard.html';
+                } else {
+                    alert('Login gagal. Periksa email, password, dan role Anda.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

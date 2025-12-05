@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PadelONE - Booking Lapangan Padel Terbaik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-table-tennis-paddle-ball text-2xl text-primary"></i>
+                    <a href="index.html" class="text-2xl font-bold text-dark">Padel<span class="text-primary">ONE</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-primary">Fitur</a>
+                    <a href="#how-it-works" class="text-gray-700 hover:text-primary">Cara Kerja</a>
+                    <a href="#venues" class="text-gray-700 hover:text-primary">Venue</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary">Kontak</a>
+                </div>
+                <div>
+                    <a href="login.html" class="cta">Masuk</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-r from-blue-50 to-green-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Booking Lapangan Padel <span class="text-primary">Mudah</span> & <span class="text-secondary">Cepat</span></h1>
+                    <p class="text-gray-600 text-lg mb-8">Temukan lapangan padel terbaik di kota Anda, cek ketersediaan waktu, dan booking dengan mudah dalam hitungan menit.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="login.html?role=user" class="cta">Booking Sekarang</a>
+                        <a href="#how-it-works" class="bg-white text-primary border border-primary px-8 py-3 rounded-lg hover:bg-blue-50 transition text-center font-medium">Pelajari Lebih Lanjut</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1595435934247-5d33b7f92c70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Lapangan Padel" class="rounded-xl shadow-2xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-dark mb-12">Fitur Unggulan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="bg-primary w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-search text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Cari & Temukan Venue</h3>
+                    <p class="text-gray-600">Temukan lapangan padel terdekat dengan fasilitas lengkap dan harga terbaik.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="bg-secondary w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-calendar-check text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Booking Online Instan</h3>
+                    <p class="text-gray-600">Pilih tanggal dan jam yang tersedia, booking langsung dengan pembayaran mudah.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <div class="bg-accent w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Manajemen Lengkap</h3>
+                    <p class="text-gray-600">Fitur manajemen untuk mitra dan admin untuk kelola booking, keuangan, dan laporan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-dark mb-12">Cara Kerja Aplikasi</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        <span class="text-2xl font-bold text-primary">1</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Daftar/Masuk</h3>
+                    <p class="text-gray-600 text-sm">Buat akun atau masuk ke aplikasi</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        <span class="text-2xl font-bold text-primary">2</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Cari Venue</h3>
+                    <p class="text-gray-600 text-sm">Temukan lapangan padel terdekat</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        <span class="text-2xl font-bold text-primary">3</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Pilih Waktu</h3>
+                    <p class="text-gray-600 text-sm">Pilih tanggal & jam yang tersedia</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+                        <span class="text-2xl font-bold text-primary">4</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Booking & Bayar</h3>
+                    <p class="text-gray-600 text-sm">Konfirmasi booking dan lakukan pembayaran</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Roles -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-dark mb-12">Untuk Siapa Aplikasi Ini?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- User Card -->
+                <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition text-center">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-user text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pemain Padel</h3>
+                    <p class="text-gray-600 mb-4">Booking lapangan dengan mudah, cek ketersediaan waktu, dan bayar secara online.</p>
+                    <a href="login.html?role=user" class="text-primary font-medium">Masuk sebagai User →</a>
+                </div>
+                
+                <!-- Partner Card -->
+                <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-secondary text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pemilik Venue</h3>
+                    <p class="text-gray-600 mb-4">Kelola lapangan, lihat jadwal booking, pantau pendapatan, dan kelola inventaris.</p>
+                    <a href="login.html?role=partner" class="text-secondary font-medium">Masuk sebagai Mitra →</a>
+                </div>
+                
+                <!-- Admin Card -->
+                <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition text-center">
+                    <div class="bg-amber-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-cog text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Admin Sistem</h3>
+                    <p class="text-gray-600 mb-4">Pantau seluruh sistem, kelola user dan mitra, analisis data, dan laporan keuangan.</p>
+                    <a href="login.html?role=admin" class="text-accent font-medium">Masuk sebagai Admin →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary relative">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl font-bold text-white mb-6 drop-shadow-lg">Siap Mulai Booking Lapangan Padel?</h2>
+            <p class="text-white text-lg mb-8 max-w-2xl mx-auto drop-shadow-lg">Bergabung dengan ribuan pemain padel yang telah menggunakan PadelONE untuk pengalaman booking yang lebih mudah.</p>
+            <a href="login.html" class="cta">Daftar Sekarang - Gratis!</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer text-white">
+        <div class="container mx-auto px-4">
+            <div class="footer-inner">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <i class="fas fa-table-tennis-paddle-ball"></i>
+                    </div>
+                    <div>
+                        <a href="index.html" class="logo-text">Padel<span class="one-accent">ONE</span></a>
+                        <p class="muted">Booking lapangan padel terbaik dengan pengalaman tanpa ribet.</p>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-4">Tautan</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#features" class="text-gray-400 hover:text-white">Fitur</a></li>
+                            <li><a href="#how-it-works" class="text-gray-400 hover:text-white">Cara Kerja</a></li>
+                            <li><a href="#venues" class="text-gray-400 hover:text-white">Venue</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">Dukungan</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white">Bantuan</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Kontak</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4">Legal</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white">Kebijakan Privasi</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white">Syarat & Ketentuan</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>@2025 PadelONE. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script>
+        // Simpel script untuk smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

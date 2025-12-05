@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "email": "demo@padelone.test",
+    "name": "Demo User",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "email": "owner@venue.test",
+    "name": "Mitra Contoh",
+    "role": "partner"
+  },
+  {
+    "id": 3,
+    "email": "admin@padelone.test",
+    "name": "Admin",
+    "role": "admin"
+  }
+]

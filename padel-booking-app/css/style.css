@@ -1,0 +1,247 @@
+/* Custom CSS untuk PadelONE - Modern / Tech UI */
+:root{
+    --bg-1: #ffffff;
+    --bg-2: #f3f4f6;
+    --text-dark: #0b1220;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-2: #8b5cf6;
+    --btn-gradient: linear-gradient(90deg,#2563eb 0%, #8b5cf6 100%);
+    --radius: 12px;
+}
+
+/* Global Styles */
+*{ box-sizing: border-box; }
+
+body{
+    font-family: 'Inter', 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    margin:0;
+    background: linear-gradient(180deg,var(--bg-1) 0%, var(--bg-2) 100%);
+    color:var(--text-dark);
+    -webkit-font-smoothing:antialiased;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Dashboard Styles */
+.active-role {
+    border-width: 2px !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Card Hover Effects */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styles */
+.btn-primary {
+    background: var(--btn-gradient);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    box-shadow: 0 10px 30px rgba(37,99,235,0.12);
+    border: none;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-primary:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(139,92,246,0.14);
+}
+
+/* Utility color mappings to match Tailwind-like classes used in HTML */
+.text-primary{ color: var(--accent); }
+.text-secondary{ color: var(--accent-2); }
+.bg-primary{ background: var(--accent); }
+.bg-secondary{ background: var(--accent-2); }
+
+/* CTA helper (used in HTML for links/buttons) */
+.cta{
+    display:inline-block;
+    text-decoration:none;
+    padding:0.75rem 1.25rem;
+    border-radius: 0.75rem;
+    font-weight:600;
+    color:#fff;
+    background: var(--btn-gradient);
+    box-shadow: 0 12px 30px rgba(37,99,235,0.12);
+}
+
+
+/* Status Badges */
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.status-confirmed {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-cancelled {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Calendar Styles */
+.calendar-day {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    cursor: pointer;
+}
+
+.calendar-day:hover {
+    background-color: #f3f4f6;
+}
+
+.calendar-day.selected {
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* Responsive Table */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* Loading Spinner */
+.spinner {
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top: 3px solid #3b82f6;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Layout utilities */
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Hero / CTA */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:2rem;
+    padding:4rem 0;
+}
+
+.hero .hero-left{
+    flex:1;
+}
+
+.hero .hero-right{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.cta-card{
+    background: linear-gradient(180deg, rgba(16,24,40,0.06), rgba(255,255,255,0.02));
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: 0 6px 30px rgba(12,18,40,0.06);
+    backdrop-filter: blur(6px);
+}
+
+.cta-title{
+    font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+    font-weight: 700;
+    margin:0 0 0.5rem 0;
+}
+
+.cta-text{
+    color:var(--muted);
+    margin-bottom:1.25rem;
+}
+
+.cta-actions{ display:flex; gap:1rem; align-items:center; }
+
+/* Footer */
+.site-footer{
+    padding:2.25rem 0;
+    margin-top:3rem;
+    background: linear-gradient(180deg,#061526 0%, #071a2a 100%);
+    color: #e6f0fb;
+}
+
+.footer-inner{ display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+
+.footer-left{ display:flex; align-items:center; gap:0.75rem; }
+
+.footer-logo{
+    width:54px;
+    height:54px;
+    border-radius:12px;
+    background: var(--btn-gradient);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow: 0 12px 40px rgba(37,99,235,0.18);
+}
+
+.footer-logo i{ color:#fff; font-size:22px; }
+
+.logo-text{ font-weight:800; color: #ffffff; font-size:1.15rem; display:block; }
+
+.logo-text .one-accent{ color: #7be9ff; }
+
+.footer-right{ color:rgba(230,240,251,0.9); font-size:0.95rem; }
+
+/* Small helpers */
+.muted{ color:var(--muted); }
+.rounded-lg{ border-radius: 12px; }

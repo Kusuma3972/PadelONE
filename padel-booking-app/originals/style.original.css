@@ -1,0 +1,20 @@
+:root {
+  /* Ice blue background + tech accents (biru -> ungu) */
+  --bg-1: #e8f9ff; /* ice blue light */
+  --bg-2: #f5fbff; /* ice blue subtle */
+  --accent: #3b82f6; /* bright blue */
+  --accent-2: #8b5cf6; /* purple accent */
+  --btn-gradient: linear-gradient(90deg, #3b82f6 0%, #8b5cf6 100%);
+  --muted: #6b7280;
+  --text-dark: #071023;
+  --glass: rgba(255,255,255,0.55);
+  --glass-ice: rgba(230,249,255,0.55);
+  --radius: 12px;
+  --shadow-sm: 0 4px 18px rgba(11, 42, 73, 0.06);
+  --shadow-md: 0 12px 36px rgba(11, 42, 73, 0.10);
+  --shadow-lg: 0 24px 64px rgba(11, 42, 73, 0.16);
+  font-family: 'Poppins', Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+
+/* (backup copy of original style.css) */
